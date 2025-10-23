@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WinGo Game Interface</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="mobile-container">
+        <header class="top-header">
+            <i class="fa-solid fa-arrow-left"></i>
+            <img src="https://via.placeholder.com/100x30.png?text=92PKR" alt="Logo" class="logo">
+            <div class="header-icons">
+                <i class="fa-solid fa-headset"></i>
+                <i class="fa-solid fa-arrows-rotate"></i>
+            </div>
+        </header>
+
+        <section class="wallet-section">
+            <div class="balance">
+                <span>Wallet balance</span>
+                <h3>Rs 0.92</h3>
+            </div>
+            <div class="wallet-buttons">
+                <button class="btn btn-withdraw">Withdraw</button>
+                <button class="btn btn-deposit">Deposit</button>
+            </div>
+        </section>
+
+        <div class="notice-bar">
+            <i class="fa-solid fa-volume-high"></i>
+            <span>All players registered on this platform must bind...</span>
+            <button class="btn-detail">Detail</button>
+        </div>
+
+        <nav class="game-tabs">
+            <button class="tab-btn active">WinGo 30sec</button>
+            <button class="tab-btn">WinGo 1 Min</button>
+            <button class="tab-btn">WinGo 3 Min</button>
+            <button class="tab-btn">WinGo 5 Min</button>
+        </nav>
+
+        <section class="game-area">
+            <div class="game-info">
+                <div class="how-to-play">
+                    <i class="fa-solid fa-circle-question"></i> How to play
+                </div>
+                <div class="timer-info">
+                    <span class="timer-title">Time remaining</span>
+                    <div class="timer-clock">00:04</div>
+                    <span class="period-id">20251021100051864</span>
+                </div>
+            </div>
+
+            <div class="result-display">
+                <div class="result-number">0</div>
+                <div class="result-number">4</div>
+            </div>
+        </section>
+
+        <section class="history-section">
+            <nav class="history-tabs">
+                <button class="history-tab-btn active">Game history</button>
+                <button class="history-tab-btn">Chart</button>
+                <button class="history-tab-btn">Follow Strategy</button>
+            </nav>
+
+            <table class="history-table">
+                <thead>
+                    <tr>
+                        <th>Period</th>
+                        <th>Number</th>
+                        <th>Big/Small</th>
+                        <th>Color</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>20251021100051863</td>
+                        <td class="num-8">8</td>
+                        <td>Big</td>
+                        <td><span class="color-dot red"></span></td>
+                    </tr>
+                    <tr>
+                        <td>20251021100051862</td>
+                        <td class="num-1">1</td>
+                        <td>Small</td>
+                        <td><span class="color-dot green"></span></td>
+                    </tr>
+                    <tr>
+                        <td>20251021100051861</td>
+                        <td class="num-8">8</td>
+                        <td>Big</td>
+                        <td><span class="color-dot red"></span></td>
+                    </tr>
+                    <tr>
+                        <td>20251021100051860</td>
+                        <td class="num-2">2</td>
+                        <td>Small</td>
+                        <td><span class="color-dot red"></span></td>
+                    </tr>
+                    <tr>
+                        <td>20251021100051859</td>
+                        <td class="num-4">4</td>
+                        <td>Small</td>
+                        <td><span class="color-dot red"></span></td>
+                    </tr>
+                    <tr>
+                        <td>20251021100051858</td>
+                        <td class="num-5">5</td>
+                        <td>Big</td>
+                        <td><span class="color-dot green"></span><span class="color-dot purple"></span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </div>
+</body>
+  </html>
+  
